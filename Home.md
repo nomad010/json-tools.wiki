@@ -19,6 +19,8 @@ Given two JSON blobs it prints a 'patch' of the two structures.
    * Need to note two different types of differences: Structural and value
    * The structural difference is when we have a list in one blob and an object in another, for instance.
    * The value difference is when we have two strings with different contents.
+
+Idea: If called on a file and a stream we index the file first to speed up searches in the stream. If called on two files, we index the smallest of them.
  
 JSON patcher
 ============
